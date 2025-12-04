@@ -1,0 +1,5 @@
+services\PerfilesService.class
+com\mycompany\apimatchmakerbarceloluciano\JakartaRestConfiguration.class
+api\PerfilesResource.class
+dtos\ProfileDTO.class
+com\mycompany\apimatchmakerbarceloluciano\resources\JakartaEE10Resource.class
